@@ -1,0 +1,19 @@
+{
+  "name": "Velvet Care",
+  "short_name": "VelvetCare",
+  "description": "Klinik Hewan Terpercaya di Cibubur Raya",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#6B21A8",
+  "theme_color": "#6B21A8",
+  "orientation": "portrait",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "categories": ["medical", "pet", "health"],
+  "lang": "id-ID",
+  "dir": "ltr"
+}
